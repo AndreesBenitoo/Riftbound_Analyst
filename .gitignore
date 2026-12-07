@@ -1,0 +1,8 @@
+# Replays privados
+/replays/**
+!/replays/.gitkeep
+
+# Datos procesados locales
+/data/
+.DS_Store
+pyproject.toml
