@@ -93,8 +93,8 @@ Estos principios incorporan aprendizajes de Mateo Ferreira, *The Mathematics of 
 
 1. Priorizar el aprendizaje estratégico frente a automatizar decisiones.
 2. Construir un sistema híbrido de Machine Learning y LLM.
-3. Empezar analizando una única baraja en profundidad.
-4. Utilizar partidas propias como primera fuente de investigación.
+3. Empezar con Kennen como baraja de investigación y Kennen contra Ornn como primer matchup de estudio. Mantener la arquitectura y la ingesta independientes de la baraja.
+4. Partir de partidas propias y ampliar la recopilación a otros jugadores y barajas con los permisos correspondientes.
 5. Desarrollar mediante Spec-Driven Development.
 6. Trabajar inicialmente con VS Code y Codex.
 7. Mantener el entrenamiento y almacenamiento en local.
@@ -174,11 +174,11 @@ El win rate se utilizará como indicador complementario, no como única medida d
 | H-02 | Las fuentes y sus condiciones permiten el tratamiento previsto. | Condición previa a la ingesta y al uso de datos, especialmente del meta. |
 | H-03 | Los conceptos estratégicos pueden representarse con variables y anotaciones útiles. | Debe comprobarse mediante revisión manual y testing. |
 | H-04 | Existe suficiente evidencia para entrenar y validar modelos. | Si no se confirma, utilizar análisis descriptivo y coaching basado en conocimiento contrastado. |
-| D-01 | Confirmar la baraja, decklist, versión del formato y matchups piloto. | Kha'Zix es una propuesta inicial, no una selección cerrada. |
+| D-01 | Fijar decklist y versión del formato del piloto. | Kennen y Kennen contra Ornn están aprobados como foco inicial. |
 | D-02 | Confirmar plataforma habitual y disponibilidad de replays. | Determina el método de adquisición. |
 | D-03 | Definir alcance futuro, acceso a revisión experta y tratamiento de datos por LLM. | Determina restricciones, validación y costes. |
 
-No se han inspeccionado todavía replays reales, entrenado modelos ni obtenido autorizaciones. No se selecciona aquí un algoritmo definitivo ni se promete la detección fiable de todos los errores.
+DATA_DISCOVERY documenta una auditoría exploratoria de cuatro exportaciones RiftAtlas v2 de dos series. STRATEGIC_REVIEW_FRAMEWORK recoge un primer caso de revisión, SR-001, con veredicto indeterminado. Siguen pendientes los permisos, el contraste visual, la validación del catálogo y la ampliación de las revisiones. El entrenamiento y la validación de modelos quedan para fases posteriores.
 
 ## 12. Relación con la fase 0 y documentos siguientes
 
